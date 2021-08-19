@@ -25,9 +25,6 @@ class Missions
 forcedDifficulty = "Custom";//Forces the custom Difficulty in Profile.Arma3Profile
 ```
 
-
-`forcedDifficulty = "Custom";//Forces the custom Difficulty in Profile.Arma3Profile`
-
 3. Change Ace options in game while (#login) logged in as Admin to enable best basic ace medical.
 
 4. Game may need a (#restart) to launch and you can start new game and it will force it to your difficulty.
