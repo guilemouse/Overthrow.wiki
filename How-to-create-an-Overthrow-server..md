@@ -1,6 +1,4 @@
-Welcome to the Overthrow wiki!
-
-I have not had the time to write a full guide, but here's a short version.
+### I have not had the time to write a full guide, but here's a short version.
 
 1. Install [FASTER by Foxlider](https://github.com/Foxlider/FASTER)(Server GUI launcher) then follow through with their instructions.
 
