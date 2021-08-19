@@ -22,8 +22,8 @@ class Missions
         };
     };
 };
-```
 forcedDifficulty = "Custom";//Forces the custom Difficulty in Profile.Arma3Profile
+```
 
 
 `forcedDifficulty = "Custom";//Forces the custom Difficulty in Profile.Arma3Profile`
