@@ -35,7 +35,7 @@ This is 71% flat rate tax, to anyone earning over $79k to $100k from leasing
 
 ***
 
-This formula allows people to get increased income but more the income from leasing (passive income), more it will go in the pockets of the generals that control the resistance public fund. It caps out at $29k so it leaves very little desire to hoard income and most income will be going to the armies for Overthrowing the opposition. PS. Active economic gains, like selling loot/drugs are not taxed at all.
+This formula allows people to get increased income but more the income from leasing (passive income), more it will go in the pockets of the generals that control the resistance public fund. It caps out at $29k so it leaves very little desire to hoard income and most income will be going to the armies for Overthrowing the opposition. PS. **Active economic gains, like selling loot/drugs are not taxed at all.**
 
 ***
 
