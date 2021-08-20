@@ -1,6 +1,6 @@
 # Welcome to the Overthrow wiki! 
 
-Here are some guides written by me, hopefully to help you start playing this fantastic game mode.
+Here are some guides written by me, hopefully to help you start playing this game mode.
 
 ***
 
