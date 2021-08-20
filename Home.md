@@ -13,3 +13,11 @@ Here are some guides written by me, hopefully to help you start playing this fan
 # Explore
 
 [What is new about Overthrow 2021's Economy?!](https://github.com/guilemouse/Overthrow/wiki/New-Economy)
+
+# How can I Help?
+
+[If you're a player? Click me.](https://github.com/guilemouse/Overthrow/discussions/3)
+
+[Want to learn to code?](https://github.com/guilemouse/Overthrow/discussions/3)
+
+[Already know how to code?!!](https://github.com/guilemouse/Overthrow/issues)
