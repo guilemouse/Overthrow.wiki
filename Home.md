@@ -1,5 +1,10 @@
-Welcome to the Overthrow wiki! 
+# Welcome to the Overthrow wiki! 
 
-(mainly for windows 10)
+Here are some guides written by me, hopefully to help you start playing this fantastic game mode.
 
-Info on guides to setting up the server, and compatible mods in the future will be here.
+***
+
+# Guides:
+
+[How to create a Windows Server?!](https://github.com/guilemouse/Overthrow/wiki/How-to-create-an-Overthrow-server.) 
+
