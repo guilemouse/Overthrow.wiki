@@ -55,7 +55,7 @@ The less populated the place, the more stable it is, the less people wanting to 
 ***
 
 # 3. Deedlock and the Housing Bubble
-* You can sell houses owned by monopoly players
+## You can sell houses owned by monopoly players
 
 ***
 
