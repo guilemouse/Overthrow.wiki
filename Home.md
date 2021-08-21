@@ -18,6 +18,6 @@ Here are some guides written by me, hopefully to help you start playing this gam
 
 [If you're a player? Click me.](https://github.com/guilemouse/Overthrow/discussions/3)
 
-[Want to learn to code?](https://github.com/guilemouse/Overthrow/discussions/3)
+[Want to learn to code?](https://github.com/guilemouse/Overthrow/discussions/13)
 
 [Already know how to code?!!](https://github.com/guilemouse/Overthrow/issues)
