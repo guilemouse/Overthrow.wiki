@@ -33,4 +33,4 @@
 
 # How to turn off BattlEye
 
-[Battle Eye turn off](https://i.imgur.com/qgfxGBB.png)
+![How to turn off battleYe](https://i.imgur.com/qgfxGBB.png)
