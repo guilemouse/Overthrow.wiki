@@ -1,6 +1,6 @@
 # Disclaimers:
 
-- Regardless of which Overthrow you choose to install, either as a server or a client, make sure you only have ONE Overthrow version loaded at a time.
+- Regardless of which Overthrow version you choose to install, as a server or a client, make sure you only have ONE and the SAME Overthrow version loaded per player and per host.
 - You must host it in a multiplayer server (either through Local Area Network (LAN) or Online) 
 - You NEED at least, ACE and CBA. Both accessible via steam or github.
 - You Don't need bikey signed versions if you don't need to verify signatures on the server
