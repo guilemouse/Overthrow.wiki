@@ -4,6 +4,7 @@
 - You must host it in a multiplayer server (either through Local Area Network (LAN) or Online) 
 - You NEED dependency mods, ACE and CBA. Both accessible via steam or github.
 - You Don't need bikey signed versions if you don't need to verify signatures on the server
+- You Don't need battlEye, and can turn it off if you trust your players not to run hacks etc.,
 
 # How to Install via Steam (Client):
 
@@ -29,3 +30,7 @@
 10. Do the same for "ace", then "Overthrow-Dev 2021 by Dorf" or whichever vanilla version you choose to load.
 
 11. Now you can hit play, on the bottom left, Arma will launch and it will allow you to join a server hosting the exact same 3 mods you just selected.
+
+# How to turn off BattlEye
+
+[Battle Eye turn off](https://i.imgur.com/qgfxGBB.png)
