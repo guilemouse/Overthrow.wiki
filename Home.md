@@ -1,8 +1,8 @@
 # Welcome to the Overthrow wiki! 
 
-Where's the OLD wikipedia?!
+**Where's the OLD wikipedia?!**
 
-[Died but still lives on through this web archive.](http://web.archive.org/web/20190712011645/http://armaoverthrow.com/index.php?title=Playing_Overthrow)
+Still alive, but dead. [On web archive](http://web.archive.org/web/20190712011645/http://armaoverthrow.com/index.php?title=Playing_Overthrow)
 
 ***
 
