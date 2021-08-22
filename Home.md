@@ -1,6 +1,8 @@
 # Welcome to the Overthrow wiki! 
 
-Here are some guides written by me, hopefully to help you start playing this game mode.
+Where's the OLD wikipedia?!
+
+(It died, but still lives on in a web archive.)
 
 ***
 
