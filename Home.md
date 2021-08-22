@@ -10,9 +10,13 @@ Still alive, but dead. [On web archive](http://web.archive.org/web/2019071201164
 
 [How to create a Windows Server?!](https://github.com/guilemouse/Overthrow/wiki/How-to-create-an-Overthrow-server.) 
 
+[How do I install the mod?](https://github.com/guilemouse/Overthrow/wiki/How-to-install-Overthrow-as-a-Player%3F)
+
 [How do I make money in the game?!](https://github.com/guilemouse/Overthrow/wiki/How-I-make-Money%3F)
 
 # Explore
+
+[Features of Overthrow](https://github.com/guilemouse/Overthrow/wiki/Overthrow-Features)
 
 [What is new about Overthrow 2021's Economy?!](https://github.com/guilemouse/Overthrow/wiki/New-Economy)
 
