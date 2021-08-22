@@ -1,4 +1,4 @@
-# Disclaimers:
+## Disclaimers:
 
 - Regardless of which Overthrow version you choose to install, as a server or a client, make sure you only have ONE and the SAME Overthrow version loaded per player and per host that joins each other.
 - You must host it in a multiplayer server (either through Local Area Network (LAN) or Online) 
@@ -6,7 +6,7 @@
 - You Don't need bikey signed versions if you don't need to verify signatures on the server
 - You Don't need battlEye, and can turn it off if you trust your players not to run hacks etc.,
 
-# How to Install via Steam (Client):
+## How to Install via Steam (Client):
 
 1. Go to this link ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2572102841))
 2. Make sure you're logged in to Steam and click "Subscribe".
@@ -31,6 +31,6 @@
 
 11. Now you can hit play, on the bottom left, Arma will launch and it will allow you to join a server hosting the exact same 3 mods you just selected.
 
-# How to turn off BattlEye
+## How to turn off BattlEye
 
 ![How to turn off battleYe](https://i.imgur.com/qgfxGBB.png)
