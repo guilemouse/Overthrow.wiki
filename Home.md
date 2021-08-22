@@ -16,7 +16,7 @@ Still alive, but dead. [On web archive](http://web.archive.org/web/2019071201164
 
 # Explore
 
-[Features of Overthrow](https://github.com/guilemouse/Overthrow/wiki/Overthrow-Features)
+[Features of Overthrow (WIP)](https://github.com/guilemouse/Overthrow/wiki/Overthrow-Features)
 
 [What is new about Overthrow 2021's Economy?!](https://github.com/guilemouse/Overthrow/wiki/New-Economy)
 
