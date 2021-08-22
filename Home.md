@@ -2,7 +2,7 @@
 
 Where's the OLD wikipedia?!
 
-(It died, but still lives on in a web archive.)
+[Died but still lives on through this web archive.](http://web.archive.org/web/20190712011645/http://armaoverthrow.com/index.php?title=Playing_Overthrow)
 
 ***
 
